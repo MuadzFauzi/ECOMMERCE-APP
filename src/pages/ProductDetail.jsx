@@ -41,9 +41,7 @@ export default function ProductDetail() {
         <div>
           <h2>{product.title}</h2>
           <p style={{ color: "#666" }}>{product.category}</p>
-          <h3 style={{ color: "#E67E22" }}>
-            ${product.price.toFixed(2)}
-          </h3>
+          <h3 style={{ color: "#E67E22" }}>${product.price.toFixed(2)}</h3>
           <p>{product.description}</p>
 
           <button

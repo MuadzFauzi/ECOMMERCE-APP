@@ -1,0 +1,6 @@
+Package           Current  Wanted  Latest  Location                       Depended by
+@eslint/js         9.39.4  9.39.4  10.0.1  node_modules/@eslint/js        ecommerce-app
+axios              1.13.6  1.14.0  1.14.0  node_modules/axios             ecommerce-app
+eslint             9.39.4  9.39.4  10.2.0  node_modules/eslint            ecommerce-app
+react-router-dom   7.13.1  7.14.0  7.14.0  node_modules/react-router-dom  ecommerce-app
+vite                8.0.0   8.0.3   8.0.3  node_modules/vite              ecommerce-app
